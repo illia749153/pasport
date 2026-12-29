@@ -1,0 +1,6 @@
+{
+  "name": "Паспортний Сервер",
+  "description": "Локальна система цифрових паспортів, економіки монет та керування сервером Python з генератором готового HTML і Python коду.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
